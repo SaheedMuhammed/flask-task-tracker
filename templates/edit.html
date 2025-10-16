@@ -4,10 +4,70 @@
     <meta charset="UTF-8">
     <title>Edit Task</title>
     <style>
-        body { font-family: Arial, sans-serif; background: #f5f5f5; text-align: center; }
-        form { margin-top: 50px; }
-        input[type="text"] { padding: 8px; width: 250px; }
-        button { padding: 8px 12px; margin-left: 5px; }
+        body {
+            font-family: "Poppins", sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+            color: #f8f9fa;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 2rem;
+            letter-spacing: 1px;
+            color: #00e0ff;
+            margin: 0;
+            padding: 25px 0;
+            background: rgba(0,0,0,0.4);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+        }
+
+        form {
+            margin-top: 80px;
+        }
+
+        input[type="text"] {
+            padding: 10px 15px;
+            width: 260px;
+            border: none;
+            border-radius: 25px;
+            outline: none;
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            font-size: 15px;
+        }
+
+        button {
+            padding: 10px 18px;
+            margin-left: 8px;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #00e0ff, #8e2de2);
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            color: #00e0ff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        a:hover {
+            color: #8e2de2;
+        }
     </style>
 </head>
 <body>
@@ -15,8 +75,9 @@
 
     <form method="POST">
         <input type="text" name="title" value="{{ task[1] }}" required>
-        <button type="submit">Save</button>
-        <a href="/">Cancel</a>
+        <button type="submit">Save Changes</button>
     </form>
+
+    <a href="/">← Back to Task List</a>
 </body>
 </html>
